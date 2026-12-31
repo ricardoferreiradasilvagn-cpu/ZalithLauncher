@@ -1,0 +1,16 @@
+[package]
+name = "vespe_189"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "vespe_189"
+crate-type = ["cdylib"]
+
+[profile.release]
+strip = true
+opt-level = 3
+lto = true
+
+[dependencies]
+jni = "0.21"
